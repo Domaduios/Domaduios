@@ -1,0 +1,124 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Domaduios Youssef Farag — Frontend Developer and AI Enthusiast">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05070f"/>
+      <stop offset="52%" stop-color="#0b1124"/>
+      <stop offset="100%" stop-color="#060812"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 115) rotate(130) scale(360 220)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#2563eb" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#05070f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 250) rotate(-18) scale(380 200)">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#6d28d9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#05070f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="68" y1="120" x2="640" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="68%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.42"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulse 3.2s ease-in-out infinite; }
+      .spin-slow { transform-origin: 965px 175px; animation: spin 38s linear infinite; }
+      .spin-rev { transform-origin: 965px 175px; animation: spin 26s linear infinite reverse; }
+      .cursor { animation: blink 1.15s steps(1, end) infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse, .spin-slow, .spin-rev, .cursor { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Obsidian Canvas -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glowBlue)"/>
+    <rect width="1200" height="320" fill="url(#glowViolet)"/>
+
+    <!-- Top Terminal Chrome Bar -->
+    <rect x="0" y="0" width="1200" height="42" fill="#090d1b" fill-opacity="0.88"/>
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="28" cy="21" r="5" fill="#334155"/>
+    <circle cx="46" cy="21" r="5" fill="#475569"/>
+    <circle cx="64" cy="21" r="5" fill="#38bdf8" fill-opacity="0.8"/>
+    <text x="90" y="25" class="mono" font-size="12" fill="#94a3b8" letter-spacing="0.4">domaduios@innovation-univ  ~  /profile</text>
+
+    <!-- Status Pill (Top Right) -->
+    <rect x="928" y="10" width="246" height="22" rx="11" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1"/>
+    <circle cx="945" cy="21" r="3.5" fill="#34d399" class="pulse"/>
+    <text x="957" y="25" class="mono" font-size="10.5" fill="#cbd5e1" letter-spacing="0.6">OPEN TO COLLABORATION · EGYPT</text>
+
+    <!-- Geometric Obsidian Constellation (Right) -->
+    <g opacity="0.92">
+      <g class="spin-slow">
+        <circle cx="965" cy="175" r="102" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 9"/>
+        <circle cx="965" cy="73" r="3" fill="#38bdf8"/>
+        <circle cx="965" cy="277" r="2.5" fill="#8b5cf6"/>
+      </g>
+      <g class="spin-rev">
+        <ellipse cx="965" cy="175" rx="82" ry="34" transform="rotate(-24 965 175)" stroke="#818cf8" stroke-opacity="0.32" stroke-width="1.2"/>
+        <circle cx="1040" cy="142" r="3" fill="#a855f7"/>
+      </g>
+      <circle cx="965" cy="175" r="52" stroke="#1e293b" stroke-width="1.2" fill="#0b1228" fill-opacity="0.65"/>
+      <polygon points="965,143 993,175 965,207 937,175" fill="none" stroke="url(#accentLine)" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="965,157 980,175 965,193 950,175" fill="#38bdf8" fill-opacity="0.24" stroke="#38bdf8" stroke-width="1"/>
+      <text x="965" y="179" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#e2e8f0" letter-spacing="1">&lt;/&gt;</text>
+      <text x="965" y="298" text-anchor="middle" class="mono" font-size="10" fill="#64748b" letter-spacing="2.2">AI · WEB · SYSTEMS</text>
+    </g>
+
+    <!-- Prompt Line -->
+    <text x="64" y="96" class="mono" font-size="13" fill="#38bdf8">$ whoami</text>
+    <rect x="134" y="84" width="7" height="14" rx="1" fill="#8b5cf6" class="cursor"/>
+
+    <!-- Name -->
+    <text x="64" y="156" class="sans" font-size="48" font-weight="800" letter-spacing="-1.2" fill="url(#nameGrad)">Domaduios Youssef Farag</text>
+
+    <!-- Accent Underline -->
+    <rect x="64" y="172" width="112" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+    <!-- Role -->
+    <text x="64" y="210" class="sans" font-size="20" font-weight="600" fill="#cbd5e1" letter-spacing="0.2">
+      Frontend Developer <tspan fill="#38bdf8">·</tspan> AI Enthusiast
+    </text>
+
+    <!-- Tagline -->
+    <text x="64" y="246" class="sans" font-size="15" fill="#94a3b8">
+      Engineering modern web interfaces and intelligent systems — from cognitive simulation to developer tooling.
+    </text>
+
+    <!-- Bottom Metadata Strip -->
+    <line x1="64" y1="274" x2="770" y2="274" stroke="#1e293b" stroke-width="1"/>
+    <text x="64" y="296" class="mono" font-size="11" fill="#64748b" letter-spacing="0.8">INNOVATION UNIVERSITY · FCIT (AI · 2027)</text>
+    <text x="415" y="296" class="mono" font-size="11" fill="#818cf8" letter-spacing="0.8">GDG · IEEE · NASA SPACE APPS</text>
+
+    <!-- Top Edge Hairline -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accentLine)" opacity="0.85"/>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
