@@ -32,8 +32,8 @@
   <text x="116" y="82" class="mono" font-size="12" fill="#38bdf8">a1c03f2</text>
   <rect x="182" y="68" width="96" height="20" rx="5" fill="#0c2438" stroke="#38bdf8" stroke-opacity="0.45"/>
   <text x="230" y="82" text-anchor="middle" class="mono" font-size="10.5" fill="#38bdf8">HEAD → main</text>
-  <text x="294" y="82" class="sans" font-size="13.5" font-weight="600" fill="#f1f5f9">Frontend Developer &amp; AI Enthusiast</text>
-  <text x="615" y="82" class="sans" font-size="12.5" fill="#94a3b8">— React, TypeScript, Python/FastAPI, Firebase &amp; LLM tooling</text>
+  <text x="294" y="82" class="sans" font-size="13.5" font-weight="600" fill="#f1f5f9">AI Student &amp; Full-Stack Developer</text>
+  <text x="580" y="82" class="sans" font-size="12.5" fill="#94a3b8">— Python, FastAPI, React, TypeScript, SQL, Firebase &amp; Applied AI</text>
 
   <!-- Commit 2: GDG -->
   <circle cx="92" cy="118" r="5.5" fill="#070a14" stroke="#8b5cf6" stroke-width="2.2"/>
@@ -56,8 +56,8 @@
   <text x="116" y="198" class="mono" font-size="12" fill="#38bdf8">9c0e44a</text>
   <rect x="182" y="184" width="128" height="20" rx="5" fill="#0c2438" stroke="#38bdf8" stroke-opacity="0.4"/>
   <text x="246" y="198" text-anchor="middle" class="mono" font-size="10.5" fill="#7dd3fc">NASA Space Apps</text>
-  <text x="326" y="198" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0">Frontend Developer</text>
-  <text x="480" y="198" class="sans" font-size="12.5" fill="#94a3b8">— Rapid UI prototyping &amp; interactive data presentation</text>
+  <text x="326" y="198" class="sans" font-size="13.5" font-weight="600" fill="#e2e8f0">Frontend Contributor (2024)</text>
+  <text x="530" y="198" class="sans" font-size="12.5" fill="#94a3b8">— Team project UI development for NASA Space Apps Challenge</text>
 
   <!-- Commit 5: Education -->
   <circle cx="60" cy="232" r="6" fill="#070a14" stroke="#a855f7" stroke-width="2.5"/>
@@ -65,5 +65,5 @@
   <rect x="182" y="222" width="96" height="20" rx="5" fill="#231238" stroke="#a855f7" stroke-opacity="0.45"/>
   <text x="230" y="236" text-anchor="middle" class="mono" font-size="10.5" fill="#d8b4fe">feat(edu)</text>
   <text x="294" y="236" class="sans" font-size="13.5" font-weight="600" fill="#f1f5f9">Innovation University — FCIT</text>
-  <text x="530" y="236" class="sans" font-size="12.5" fill="#94a3b8">— B.Sc. Artificial Intelligence · Expected Graduation 2027</text>
+  <text x="530" y="236" class="sans" font-size="12.5" fill="#94a3b8">— 3rd-Year Artificial Intelligence Student · Expected Graduation 2027</text>
 </svg>
