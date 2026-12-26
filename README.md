@@ -191,8 +191,8 @@ Selected engineering and academic projects combining AI, backend services, datab
 
 <div align="center">
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=Domaduios&show_icons=true&hide_border=true&bg_color=070A14&title_color=38BDF8&icon_color=8B5CF6&text_color=CBD5E1&border_radius=12" alt="Domaduios GitHub stats" />
-<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Domaduios&layout=compact&hide_border=true&bg_color=070A14&title_color=38BDF8&text_color=CBD5E1&border_radius=12" alt="Domaduios top languages" />
+<img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Domaduios&theme=tokyonight" alt="Domaduios GitHub stats" />
+<img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Domaduios&theme=tokyonight" alt="Domaduios top languages" />
 
 <br />
 
